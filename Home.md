@@ -2,7 +2,7 @@
 
 1. Introduction
 
-2. Resources
+2. [Resources](https://github.com/mdgio/iMap/wiki/Resources)
 
 3. Getting Started
 
