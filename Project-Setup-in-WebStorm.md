@@ -15,3 +15,8 @@ Configure the server name to be "localhost."  Click Next.
 
 Configure a virtual path.  Click Finish.
 ![Virtual Path](http://204.145.182.27/Documents/Images/6-WebStorm-VirtualPath.png)
+
+There will now be a project based on the basicviewer folder available in Webstorm.
+
+![Project Setup](http://204.145.182.27/Documents/Images/6a-ProjectSetup.png)
+
