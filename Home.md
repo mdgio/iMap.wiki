@@ -1,14 +1,20 @@
-# MD iMap Template Documentation
+## MD iMap Template Documentation
 
-1. Introduction
+###  Introduction
 
-2. [Resources](https://github.com/mdgio/iMap/wiki/Resources)
+Maryland iMap provides a common platform for geospatial web development throughout the state. Redesigned with new technologies in mind, iMap offers a consistent look and feel across the browser and device spectrum. The template provides core functionality for viewing, consuming, and sharing geospatial data. Built using HTML5 web standards, the open source code base enables developer collaboration and extension. iMap also includes the capability for the ArcGIS Online user community to easily configure new web applications.
 
-3. [Getting Started](https://github.com/mdgio/iMap/wiki/Getting-Started)
 
-4. Tutorials
 
-5. Existing Widgets/Tools
+###   [Resources](https://github.com/mdgio/iMap/wiki/Resources)
+
+###   [Getting Started](https://github.com/mdgio/iMap/wiki/Getting-Started)
+
+###   Tutorials
+
+###   Existing Widgets/Tools
+
+
 
 
 ***
