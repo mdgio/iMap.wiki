@@ -1,5 +1,5 @@
 <b>Assumptions</b> <br>
-        Getting started with the MD iMap basic viewer template is easy.  Here will be described steps to access the code and start working with it using a commercially available Javascript IDE called Webstorm.  A 60 trial version is available for free.  The are two baseline assumptions in making these suggestions: <br>
+        Getting started with the MD iMap basic viewer template is easy.  Here will be described steps to access the code and start working with it using a commercially available Javascript IDE called Webstorm.  A 30 day trial version is available for free.  The are two baseline assumptions in making these suggestions: <br>
       i.	Using Microsoft Windows 7 operating system. <br>
      ii.	Fully installed Google Chrome web browser. <br>
 
@@ -15,22 +15,23 @@ In the upper left of the mdgio/Master page, you will see the "Fork" button.  Pre
 <b>IIS</b> <br>
         To run the application from the local code repository, Internet Information Services (IIS) will need to be configured on your machine.  By default, IIS is not installed on Windows 7.  Please follow the steps to install IIS in Windows:
 
-Install <br>
-1. Click Start and then click Control Panel.
-2. In Control Panel, click Programs and then click Turn Windows features on or off.
-3. In the Windows Features dialog box, click Internet Information Services and then click OK.
+<i>Install</i> <br>
+1. Click Start and then click Control Panel. <br>
+2. In Control Panel, click Programs and then click Turn Windows features on or off. <br>
+3. In the Windows Features dialog box, click Internet Information Services and then click OK. <br>
 
-Create Application <br>
+<i>Create Application</i> <br>
 
 Open IIS by serching in the Start Menu and clicking on "Internet Information Services"
 Open the "Default Website" node in the left tree view. 
 Right Click on Default Website and select "Create Application"
-Configure the Applicaton.  Give it the name "iMap" and navigate to the directory of the basicviewer code.
+Configure the Application.  Give it the name "iMap" and navigate to the directory of the basicviewer code.
 Click OK.
 
 The application has now been set up in IIS and you should be able to view it in a web browser at http://localhost/iMap
 
 <b>WebStorm</b> <br>
+[Webstorm](http://www.jetbrains.com/webstorm/) is a robust and economical Javascript IDE.  A 30 day free trial is available.  It offers a number of different functionalities that aid in working with the iMap codebase, including IntelliSense and full debugging features for Google Chrome and Mozilla Firefox.
 i.	Install <br>
 ii.	Project setup <br>
 iii.	Debug <br>
