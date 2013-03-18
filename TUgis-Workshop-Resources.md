@@ -9,7 +9,7 @@ Spatial Systems Associates, Inc.<br></i>
 Title:<br>
 BWI Transportation Study
 
-ArcGIS Online:
+ArcGIS Online:<br>
 http://maryland.maps.arcgis.com
 
 <b>ArcGIS Server Map Services</b>
