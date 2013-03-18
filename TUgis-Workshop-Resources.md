@@ -23,7 +23,7 @@ http://staging.geodata.doit.maryland.gov/arcgis/rest/services/Transportation/Tra
 Mass Transit:<br>
 http://www.mdimap.us/ArcGIS/rest/services/Transportation/MD.State.TransitRoutesAndStops/MapServer
 
-MDTA Accidents at BWI Shapefile to Download:<br>
+MDTA Accidents at BWI (Shapefile Download):<br>
 http://staging.geodata.doit.maryland.gov/documents/shapefile/MDTA_Accidents_BWI.zip
 
 
