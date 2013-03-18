@@ -8,7 +8,7 @@
 GitHub offers alot of flexibility and tools for managing a versioned code base.  Please find more details of these features in the [Resources for Git Hub](https://github.com/mdgio/iMap/wiki/Resources) section.  
 Because most of GitHub's functionality relies on command line script, it is recommended that you download the [GitHub Windows Client](http://windows.github.com/) for a simple user interface for managing and syncing your code.
 
-<b>Forking<b> </br>
+<b>Forking</b> </br>
 Once you have been granted access as a collaborator, you will be able to fork the code from Master Branch.
 In the upper left of the mdgio/Master page, you will see the "Fork" button.  Press this and a personal repository of the code will be created in your user account on the Git Server.  You can then use the "Clone in Windows" button or the GitHub Windows Client to clone the repository on your local machine.  This local repository is where you will actively develop your customized application.  Use the Window Client to sync and push changes back to the Server repository when the code is stable.
 
