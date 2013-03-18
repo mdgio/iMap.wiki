@@ -12,6 +12,13 @@ BWI Transportation Study
 ArcGIS Online:<br>
 http://maryland.maps.arcgis.com
 
+<b>Demo Applications</b><br>
+Fiscal Year 2014 Proposed Capital Budget:
+http://www.statestat.maryland.gov/capitalBudgetfy2014.asp
+
+BWI Transportation Study:
+http://staging.geodata.doit.maryland.gov/imap/index.html?appid=0b5354d4130248669ede5fed75abda58
+
 <b>ArcGIS Server Map Services</b>
 
 County Boundaries:<br>
