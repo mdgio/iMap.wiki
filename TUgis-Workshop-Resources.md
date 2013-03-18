@@ -1,12 +1,12 @@
 How to Develop Maryland iMap Applications Starting with AGO<br>
 
-Presented By:
+Presented By:<br>
 <i>Maryland Department of Information Technology<br>
 KCI Technologies<br>
 Spatial Systems Associates, Inc.<br></i>
 
 
-Name of Application:<br>
+Title:<br>
 BWI Transportation Study
 
 <b>ArcGIS Server Map Services</b>
@@ -46,5 +46,4 @@ MARC
 
 Hyperlink 2 URL:<br>
 http://mta.maryland.gov/marc-train
-
 
