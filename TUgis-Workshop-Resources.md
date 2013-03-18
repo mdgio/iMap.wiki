@@ -6,46 +6,45 @@ KCI Technologies<br>
 Spatial Systems Associates, Inc.<br></i>
 
 
-Name of Application:
+Name of Application:<br>
 BWI Transportation Study
 
 <b>ArcGIS Server Map Services</b>
 
-County Boundaries:
+County Boundaries:<br>
 http://staging.geodata.doit.maryland.gov/arcgis/rest/services/AdministrativeBoundaries/MD_State_CountyBoundaries/MapServer
 
-Transportation Statistics:
+Transportation Statistics:<br>
 http://staging.geodata.doit.maryland.gov/arcgis/rest/services/Transportation/Transportation_Statistics/MapServer
 
-Transportation Facilities:
+Transportation Facilities:<br>
 http://staging.geodata.doit.maryland.gov/arcgis/rest/services/Transportation/Transportation_Facilities/MapServer
 
-Mass Transit:
+Mass Transit:<br>
 http://www.mdimap.us/ArcGIS/rest/services/Transportation/MD.State.TransitRoutesAndStops/MapServer
 
-MDTA Accidents at BWI Shapefile to Download:
+MDTA Accidents at BWI Shapefile to Download:<br>
 http://staging.geodata.doit.maryland.gov/documents/shapefile/MDTA_Accidents_BWI.zip
 
 
 <b>Configuration Settings</b>
 
-Map Logo: 
+Map Logo: <br>
 http://staging.geodata.doit.maryland.gov/logo.png
 
-Map Logo Link:
+Map Logo Link:<br>
 http://www.mdot.maryland.gov/
 
-Hyperlink 1 Text:
+Hyperlink 1 Text:<br>
 BWI
 
-Hyperlink 1 URL:
+Hyperlink 1 URL:<br>
 http://www.bwiairport.com/en
 
-Hyperlink 2 Text:
+Hyperlink 2 Text:<br>
 MARC
 
-Hyperlink 2 URL:
+Hyperlink 2 URL:<br>
 http://mta.maryland.gov/marc-train
-
 
 
