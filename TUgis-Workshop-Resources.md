@@ -57,3 +57,13 @@ MARC
 Hyperlink 2 URL:<br>
 http://mta.maryland.gov/marc-train
 
+
+<b>GitHub Configuration Files</b><br>
+WebMap Config:
+https://github.com/mdgio/iMap/blob/master/basicviewer/webmap.js
+
+Application Config:
+https://github.com/mdgio/iMap/blob/master/basicviewer/src/modules/core/configuration/app.js
+
+Add Layers Config:
+https://github.com/mdgio/iMap/blob/master/basicviewer/AddLayers.js
