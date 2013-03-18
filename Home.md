@@ -12,5 +12,5 @@
 
 
 ***
-TUgis Workshop Resources
+[TUgis Workshop Resources](https://github.com/mdgio/iMap/wiki/TUgis-Workshop-Resources)
 ***
