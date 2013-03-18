@@ -31,6 +31,6 @@ The application has now been set up in IIS and you should be able to view it in 
 
 <b>WebStorm</b> <br>
 [Webstorm](http://www.jetbrains.com/webstorm/) is a robust and economical Javascript IDE.  A 30 day free trial is available.  It offers a number of different functionalities that aid in working with the iMap codebase, including IntelliSense and full debugging features for Google Chrome and Mozilla Firefox.
-i.	Install <br>
-ii.	Project setup <br>
-iii.	Debug <br>
+
+* 	[Project Setup](https://github.com/mdgio/iMap/wiki/Project-Setup-in-WebStorm) <br>
+* 	Debug <br>
