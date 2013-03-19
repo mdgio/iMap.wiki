@@ -26,7 +26,7 @@ Transportation Statistics:
 http://staging.geodata.doit.maryland.gov/arcgis/rest/services/Transportation/Transportation_Statistics/MapServer
   
 Transportation Facilities:  
-http://staging.geodata.doit.maryland.gov/arcgis/rest/services/Transportation/Transportation_Facilities/MapServertarget 
+http://staging.geodata.doit.maryland.gov/arcgis/rest/services/Transportation/Transportation_Facilities/MapServer 
 
 Mass Transit:  
 http://www.mdimap.us/ArcGIS/rest/services/Transportation/MD.State.TransitRoutesAndStops/MapServer 
