@@ -12,6 +12,7 @@ Maryland iMap provides a common platform for geospatial web development througho
 * ArcGIS Javascript API
 * ArcGIS Online for Organizations
 * Dojo
+* MD iMap Portal
 
 ###   [Getting Started](https://github.com/mdgio/iMap/wiki/Getting-Started)
 * Requirements
