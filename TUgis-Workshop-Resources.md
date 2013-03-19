@@ -10,30 +10,30 @@ Title:<br>
 BWI Transportation Study
 
 ArcGIS Online:<br>
-http://maryland.maps.arcgis.com
+<a href="http://maryland.maps.arcgis.com" target="_blank">Maryland State Account</a>
 
 <b>Demo Applications</b><br>
-Fiscal Year 2014 Proposed Capital Budget:<br>
-http://www.statestat.maryland.gov/capitalBudgetfy2014.asp
+iMap Capital Budget Sample:<br>
+<a href="http://www.statestat.maryland.gov/capitalBudgetfy2014.asp" target="_blank">Fiscal Year 2014 Proposed Capital Budget</a>
 
-BWI Transportation Study:<br>
-http://staging.geodata.doit.maryland.gov/imap/index.html?appid=0b5354d4130248669ede5fed75abda58
+Workshop iMap Application Sample:<br>
+<a href="http://staging.geodata.doit.maryland.gov/imap/index.html?appid=0b5354d4130248669ede5fed75abda58" target="_blank">BWI Transportation Study</a>
 
 <b>ArcGIS Server Map Services</b>
 
-County Boundaries:<br>
+County Boundaries:  
 http://staging.geodata.doit.maryland.gov/arcgis/rest/services/AdministrativeBoundaries/MD_State_CountyBoundaries/MapServer
 
-Transportation Statistics:<br>
+Transportation Statistics:  
 http://staging.geodata.doit.maryland.gov/arcgis/rest/services/Transportation/Transportation_Statistics/MapServer
+  
+Transportation Facilities:  
+http://staging.geodata.doit.maryland.gov/arcgis/rest/services/Transportation/Transportation_Facilities/MapServertarget 
 
-Transportation Facilities:<br>
-http://staging.geodata.doit.maryland.gov/arcgis/rest/services/Transportation/Transportation_Facilities/MapServer
+Mass Transit:  
+http://www.mdimap.us/ArcGIS/rest/services/Transportation/MD.State.TransitRoutesAndStops/MapServer 
 
-Mass Transit:<br>
-http://www.mdimap.us/ArcGIS/rest/services/Transportation/MD.State.TransitRoutesAndStops/MapServer
-
-MDTA Accidents at BWI (Shapefile Download):<br>
+MDTA Accidents at BWI (Shapefile Download):  
 http://staging.geodata.doit.maryland.gov/documents/shapefile/MDTA_Accidents_BWI.zip
 
 
