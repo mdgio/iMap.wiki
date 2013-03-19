@@ -61,7 +61,7 @@ http://mta.maryland.gov/marc-train
 
 <b>GitHub Configuration Files</b><br>
 WebMap Config:<br>
-https://github.com/mdgio/iMap/blob/master/basicviewer/webmap.js
+<a href="https://github.com/mdgio/iMap/blob/master/basicviewer/webmap.js">WebMap Config</a>
 
 Application Config:<br>
 https://github.com/mdgio/iMap/blob/master/basicviewer/src/modules/core/configuration/app.js
