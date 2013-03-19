@@ -6,8 +6,6 @@ KCI Technologies<br>
 Spatial Systems Associates, Inc.<br></i>
 
 
-Title:<br>
-BWI Transportation Study
 
 ArcGIS Online:<br>
 <a href="http://maryland.maps.arcgis.com" target="_blank">Maryland State Account</a>
@@ -38,6 +36,9 @@ http://staging.geodata.doit.maryland.gov/documents/shapefile/MDTA_Accidents_BWI.
 
 
 <b>Configuration Settings</b>
+
+Title:<br>
+BWI Transportation Study
 
 Map Logo: <br>
 http://staging.geodata.doit.maryland.gov/logo.png
