@@ -23,7 +23,6 @@ The iMap Code repository contains all necessary project files for the new iMap A
 
 ###   Existing Widgets/Tools
 
-###   License 
 
 ***
 
