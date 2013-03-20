@@ -21,7 +21,7 @@ Maryland iMap provides a common platform for geospatial web development througho
 
 ###   Existing Widgets/Tools
 
-
+###   License 
 
 ***
 
