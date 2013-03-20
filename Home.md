@@ -15,11 +15,7 @@ Maryland iMap provides a common platform for geospatial web development througho
 * MD iMap Portal
 
 ###   [Getting Started](https://github.com/mdgio/iMap/wiki/Getting-Started)
-* Requirements
-* GitHub
-* Forking the Code
-* Configuring IIS
-* WebStorm IDE
+
 
 ###   Tutorials
 
