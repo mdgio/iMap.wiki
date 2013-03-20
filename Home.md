@@ -28,6 +28,3 @@ Maryland iMap provides a common platform for geospatial web development througho
 
 
 
-***
-### [TUgis Workshop Resources](https://github.com/mdgio/iMap/wiki/TUgis-Workshop-Resources)
-***
