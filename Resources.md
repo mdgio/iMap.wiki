@@ -24,13 +24,17 @@ This the page for resources on
 ###  Dojo
 
 * [Documentation](http://dojotoolkit.org/)
-* [API](http://dojotoolkit.org/api/)
+* [API](http://dojotoolkit.org/api/)*
 * [AMD](http://dojotoolkit.org/documentation/tutorials/1.8/modules/)
 * [Commonly Used Elements](https://github.com/mdgio/iMap/wiki/Commonly-Used-Dojo-Elements)
 * [Theme Previewer](http://demos.dojotoolkit.org/demos/themePreviewer/demo.html)
 
 
-###  [MD iMap Portal](http://www.imap.maryland.gov/portal/)
+###  MD iMap Portal
+
+* [MD iMap Portal Home Page](http://www.imap.maryland.gov/portal/)
+* [Existing Apps](http://www.imap.maryland.gov/portal/applications.asp)
+* [Services](http://www.imap.maryland.gov/portal/search.asp)
 
 
 ***
