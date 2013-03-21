@@ -27,6 +27,7 @@ This the page for resources on
 * [API](http://dojotoolkit.org/api/)
 * [AMD](http://dojotoolkit.org/documentation/tutorials/1.8/modules/)
 * Commonly Used Elements
+* [Theme Previewer](http://demos.dojotoolkit.org/demos/themePreviewer/demo.html)
 
 
 ###  [MD iMap Portal](http://www.imap.maryland.gov/portal/)
