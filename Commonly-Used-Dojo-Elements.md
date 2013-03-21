@@ -1,29 +1,29 @@
 These elements are commonly used in the MD iMap Application Template
 
 ### Border Container
-* [Documentation](http://dojotoolkit.org/reference-guide/1.8/dijit/layout/BorderContainer.html)
-* [API Reference](http://dojotoolkit.org/api/1.8/dijit/layout/BorderContainer)
+* [Border Container Documentation](http://dojotoolkit.org/reference-guide/1.8/dijit/layout/BorderContainer.html)
+* [Border Container API Reference](http://dojotoolkit.org/api/1.8/dijit/layout/BorderContainer)
 
 ### Toggle Button
-* [Documentation](http://dojotoolkit.org/reference-guide/1.8/dijit/form/ToggleButton.html)
-* [API Reference](http://dojotoolkit.org/api/1.8/dijit/form/ToggleButton)
+* [Toggle Button Documentation](http://dojotoolkit.org/reference-guide/1.8/dijit/form/ToggleButton.html)
+* [Toggle Button API Reference](http://dojotoolkit.org/api/1.8/dijit/form/ToggleButton)
 
 ### Drop Down Button
-* [Documentation](http://dojotoolkit.org/reference-guide/1.8/dijit/form/DropDownButton.html)
-* [API Reference](http://dojotoolkit.org/api/1.8/dijit/form/DropDownButton)
+* [Drop Down Button Documentation](http://dojotoolkit.org/reference-guide/1.8/dijit/form/DropDownButton.html)
+* [Drop Down Button API Reference](http://dojotoolkit.org/api/1.8/dijit/form/DropDownButton)
 
 ### Floating Pane
-* [Documentation](http://dojotoolkit.org/reference-guide/1.8/dojox/layout/FloatingPane.html)
-* [API Reference](http://dojotoolkit.org/api/1.8/dojox/layout/FloatingPane)
+* [Floating Pane Documentation](http://dojotoolkit.org/reference-guide/1.8/dojox/layout/FloatingPane.html)
+* [Floating Pane API Reference](http://dojotoolkit.org/api/1.8/dojox/layout/FloatingPane)
 
 ### Tree
-* [Documentation](http://dojotoolkit.org/reference-guide/1.8/dijit/Tree.html)
-* [API Reference](http://dojotoolkit.org/api/1.8/dijit/Tree)
+* [Tree Documentation](http://dojotoolkit.org/reference-guide/1.8/dijit/Tree.html)
+* [Tree API Reference](http://dojotoolkit.org/api/1.8/dijit/Tree)
 
 ### Tab Container
-* [Documentation](http://dojotoolkit.org/reference-guide/1.8/dijit/layout/TabContainer.html)
-* [API Reference](http://dojotoolkit.org/api/1.8/dijit/layout/TabContainer)
+* [Tab Container Documentation](http://dojotoolkit.org/reference-guide/1.8/dijit/layout/TabContainer.html)
+* [Tab Container API Reference](http://dojotoolkit.org/api/1.8/dijit/layout/TabContainer)
 
 ### Content Pane
-* [Documentation](http://dojotoolkit.org/reference-guide/1.8/dijit/layout/ContentPane.html)
-* [API Reference](http://dojotoolkit.org/api/1.8/dijit/layout/ContentPane)
+* [Content Pane Documentation](http://dojotoolkit.org/reference-guide/1.8/dijit/layout/ContentPane.html)
+* [Content Pane API Reference](http://dojotoolkit.org/api/1.8/dijit/layout/ContentPane)
