@@ -1,6 +1,25 @@
-* [Border Container](http://dojotoolkit.org/reference-guide/1.8/dijit/layout/BorderContainer.html)
-* [Toggle Button](http://dojotoolkit.org/reference-guide/1.8/dijit/form/ToggleButton.html)
-* [Floating Pane](http://dojotoolkit.org/reference-guide/1.8/dojox/layout/FloatingPane.html)
-* [Tree View](http://dojotoolkit.org/reference-guide/1.8/dijit/Tree.html)
-* [Tab Container](http://dojotoolkit.org/reference-guide/1.8/dijit/layout/TabContainer.html)
-* [Content Pane](http://dojotoolkit.org/reference-guide/1.8/dijit/layout/ContentPane.html)
+These elements are commonly used in the MD iMap Application Template
+
+### Border Container
+* [Documentation](http://dojotoolkit.org/reference-guide/1.8/dijit/layout/BorderContainer.html)
+* [API](http://dojotoolkit.org/api/1.8/dijit/layout/BorderContainer)
+
+### Toggle Button
+* [Documentation](http://dojotoolkit.org/reference-guide/1.8/dijit/form/ToggleButton.html)
+* [API](http://dojotoolkit.org/api/1.8/dijit/form/ToggleButton)
+
+### Floating Pane
+* [Documentation](http://dojotoolkit.org/reference-guide/1.8/dojox/layout/FloatingPane.html)
+* [API](http://dojotoolkit.org/api/1.8/dojox/layout/FloatingPane)
+
+### Tree
+* [Documentation](http://dojotoolkit.org/reference-guide/1.8/dijit/Tree.html)
+* [API](http://dojotoolkit.org/api/1.8/dijit/Tree)
+
+### Tab Container
+* [Documentation](http://dojotoolkit.org/reference-guide/1.8/dijit/layout/TabContainer.html)
+* [API](http://dojotoolkit.org/api/1.8/dijit/layout/TabContainer)
+
+### Content Pane
+* [Documentation](http://dojotoolkit.org/reference-guide/1.8/dijit/layout/ContentPane.html)
+* [API](http://dojotoolkit.org/api/1.8/dijit/layout/ContentPane)
