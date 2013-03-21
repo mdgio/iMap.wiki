@@ -34,4 +34,4 @@ WebStorm is a robust and economical Javascript IDE.  A 30 day free trial is avai
 
 *       [Install](http://www.jetbrains.com/webstorm/)
 * 	[Project Setup](https://github.com/mdgio/iMap/wiki/Project-Setup-in-WebStorm) <br>
-* 	[https://github.com/mdgio/iMap/wiki/WebStorm-IDE-Debugging](Debug)<br>
+* 	[Debug](https://github.com/mdgio/iMap/wiki/WebStorm-IDE-Debugging)<br>
