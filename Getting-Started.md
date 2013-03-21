@@ -26,7 +26,7 @@ Open the "Default Website" node in the left tree view.
 Right Click on Default Website and select "Create Application"
 Configure the Application.  Give it the name "iMap" and navigate to the directory of the basicviewer code.
 Click OK.
-
+![IIS Application Setup](http://staging.geodata.doit.maryland.gov/Documents/Images/1-IIS%20Setup.png)
 The application has now been set up in IIS and you should be able to view it in a web browser at http://localhost/iMap
 
 <b>JetBrains WebStorm IDE</b> <br>
