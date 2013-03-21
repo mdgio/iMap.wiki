@@ -11,4 +11,18 @@ A few configuration steps need to be taken in order to allow full debugging from
 
 ![Debug Example](http://staging.geodata.doit.maryland.gov/Documents/Images/11-WebStorm-Debug.png)
 
+Lastly, an extension must be added to Chrome.  It is available in the Google Chrome Web Store [https://chrome.google.com/webstore/detail/jetbrains-ide-support/hmhgeddbohgjknpmjagkdomcpobmllji](here).
+
 ### Troubleshooting the Debugger
+
+1.  If WebStorm cannot find the Google Chrome executable file:
+
+![Debug Error](http://staging.geodata.doit.maryland.gov/Documents/Images/12-WebStorm-Debug-ChromeError.png)
+
+![Setting Menu](http://staging.geodata.doit.maryland.gov/Documents/Images/13-WebStorm-Debug-ChromeFix.png)
+
+![Web Browser Executable](http://staging.geodata.doit.maryland.gov/Documents/Images/14-WebStorm-Debug-ChromeFix.pg)
+
+2.  If the debugger cannot reach your break points.
+
+
