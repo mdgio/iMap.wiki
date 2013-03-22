@@ -32,7 +32,7 @@ The iMap Code repository contains all necessary project files for the new iMap A
 
 ###   Existing Widgets/Tools
 
-* Data Interop (Add Shapefile)
+* Data Interop (aka Add Shapefile)
 * Drawing Toolbar (Not Yet Implemented)
 * Basemap Gallery
 * Geolocation
