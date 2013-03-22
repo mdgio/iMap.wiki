@@ -18,9 +18,9 @@ Browse the code for help when working with Dojo, AMD, and the ArcGIS API.  Many 
 
 * When creating a new module, considering starting by copying/pasting an existing similar module.
 
-* To add a new left pane tab, reference the comments in the TabManger.js module https://github.com/mdgio/iMap/blob/master/basicviewer/src/modules/core/utilities/tabmanager.js
+* To add a new left pane tab, reference the comments in the <a href="https://github.com/mdgio/iMap/blob/master/basicviewer/src/modules/core/utilities/tabmanager.js" target="_blank">TabManger.js</a> module 
 
-* To add a new map tool, reference the comments in the ToolManger.js module https://github.com/mdgio/iMap/blob/master/basicviewer/src/modules/core/utilities/toolmanager.js
+* To add a new map tool, reference the comments in the <a href="https://github.com/mdgio/iMap/blob/master/basicviewer/src/modules/core/utilities/toolmanager.js" target="_blank">ToolManger.js</a> module 
 
 * When creating a custom module for your application, the custom tabs for the Capital Budget fork can serve as a good reference.  See: <br>
 &nbsp;&nbsp;&nbsp;<a href="https://github.com/juliafischer/iMap-CapitalBudget/tree/master/basicviewer/src/modules/custom" target="_blank">iMap Capital Budget Custom Modules</a> <br>
