@@ -11,7 +11,7 @@ For configuring the application locally, see:
 
 For registering and configuring your application as a template on ArcGIS Online visit the <a href="http://resources.arcgis.com/en/help/main/10.1/#/About_developing_with_ArcGIS_Online/01w100000089000000/" target="_blank">ESRI Help</a>
 To match your applications config options and the available config options in ArcGIS Online use the file
-<a href="https://github.com/mdgio/iMap/blob/master/basicviewer/src/modules/core/configuration/config.js" target="_blank">config.js</a> and follow the <a href="http://resources.arcgis.com/en/help/main/10.1/#/Adding_configurable_parameters_to_templates/01w10000008n000000/" target="_blank">documentation</a>
+<a href="https://github.com/mdgio/iMap/blob/master/basicviewer/src/modules/core/configuration/config.js" target="_blank">config.js</a> and follow the <a href="http://resources.arcgis.com/en/help/main/10.1/#/Adding_configurable_parameters_to_templates/01w10000008n000000/" target="_blank">documentation</a>.
 
 ### Creating new Modules
 Browse the code for help when working with Dojo, AMD, and the ArcGIS API.  Many issues might have already been encountered.
