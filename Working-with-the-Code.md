@@ -42,9 +42,9 @@ There is an additional css file called ie.css that handles special CSS propertie
 
 ### Visual Aids
 
-* [Application Loading](http://staging.geodata.doit.maryland.gov/Documents/PDFs/Application Loading Workflow.pdf)
-* [Application Workflow]( http://staging.geodata.doit.maryland.gov/Documents/PDFs/MD iMap- 3- Application Workflow.pdf)
-* [Application Hosting]( http://staging.geodata.doit.maryland.gov/Documents/PDFs/MD iMap- 10- Workflow.pdf)
+* <a href="http://staging.geodata.doit.maryland.gov/Documents/PDFs/Application Loading Workflow.pdf" target="_blank">Application Loading</a>
+* <a href="http://staging.geodata.doit.maryland.gov/Documents/PDFs/MD iMap- 3- Application Workflow.pdf" target="_blank">Application Workflow</a>
+* <a href="http://staging.geodata.doit.maryland.gov/Documents/PDFs/MD iMap- 10- Workflow.pdf" target="_blank" >Application Hosting</a>
 
 
 
