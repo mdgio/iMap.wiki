@@ -6,8 +6,8 @@ There are several methods to force Javascript to operate as an object oriented l
 
 For configuring the application locally, see: 
 * <a href="https://github.com/mdgio/iMap/blob/master/basicviewer/src/modules/core/configuration/app.js" target="_blank">app.js</a>
-&nbsp;&nbsp;&nbsp;** <a href="https://github.com/mdgio/iMap/blob/master/basicviewer/webmap.js" target="_blank">webmap.js</a>
-&nbsp;&nbsp;&nbsp;** <a href="https://github.com/mdgio/iMap/blob/master/basicviewer/AddLayers.js" target="_blank">AddLayers.js</a>
+* <a href="https://github.com/mdgio/iMap/blob/master/basicviewer/webmap.js" target="_blank">webmap.js</a>
+* <a href="https://github.com/mdgio/iMap/blob/master/basicviewer/AddLayers.js" target="_blank">AddLayers.js</a>
 
 For registering and configuring your application as a template on ArcGIS Online visit the <a href="http://resources.arcgis.com/en/help/main/10.1/#/About_developing_with_ArcGIS_Online/01w100000089000000/" target="_blank">ESRI Help</a>
 To match your applications config options and the available config options in ArcGIS Online use the file
@@ -23,8 +23,8 @@ Browse the code for help when working with Dojo, AMD, and the ArcGIS API.  Many 
 * To add a new map tool, reference the comments in the ToolManger.js module https://github.com/mdgio/iMap/blob/master/basicviewer/src/modules/core/utilities/toolmanager.js
 
 * When creating a custom module for your application, the custom tabs for the Capital Budget fork can serve as a good reference.  See: 
-* <a href="https://github.com/juliafischer/iMap-CapitalBudget/tree/master/basicviewer/src/modules/custom" target="_blank"> iMapCapital Budget Custom Modules</a> 
-* <a href="https://github.com/juliafischer/iMap-CapitalBudget/blob/master/basicviewer/src/modules/core/utilities/tabmanager.js" target="_blank">iMap Capital Budget tabmanager.js</a>
+**  <a href="https://github.com/juliafischer/iMap-CapitalBudget/tree/master/basicviewer/src/modules/custom" target="_blank"> iMapCapital Budget Custom Modules</a> 
+**  <a href="https://github.com/juliafischer/iMap-CapitalBudget/blob/master/basicviewer/src/modules/core/utilities/tabmanager.js" target="_blank">iMap Capital Budget tabmanager.js</a>
 
 * Include environment.js in your module to gain access to browser/device settings.  It is a singleton, so can be called directly, without creating a new instance.  https://github.com/mdgio/iMap/blob/master/basicviewer/src/modules/core/utilities/environment.js
 
