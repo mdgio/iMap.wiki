@@ -1,8 +1,21 @@
-Managing scope with lang.hitch()
-http://dojotoolkit.org/documentation/tutorials/1.8/hitch/
+### Managing scope 
+
+There are several methods to force Javascript to operate as an object oriented language, including additonal libraries like CoffeScript and TypeScript.  Dojo uses serveral libraries to manage scope.  Use dojo/_base/lang (i.e "lang.hitch(this, <fxn>)") for callbacks and event handlers to make sure they run in the scope of your module.  <a href+"http://dojotoolkit.org/reference-guide/1.8/dojo/_base/lang.html#dojo-base-lang-hitch" target="_blank">Dojo Documentation</a>
+
+### Configuring the Application
+
+For configuring the application locally, see: 
+* <a href="https://github.com/mdgio/iMap/blob/master/basicviewer/src/modules/core/configuration/app.js" target="_blank">app.js</a>
+* <a href="https://github.com/mdgio/iMap/blob/master/basicviewer/webmap.js" target="_blank">webmap.js</a>
+* <a href="https://github.com/mdgio/iMap/blob/master/basicviewer/AddLayers.js" target="_blank">AddLayers.js</a>
+
+For registering and configuring your application as a template on ArcGIS Online visit the ESRI Help.
+To match your applications config options and the available config options in ArcGIS Online use this file:
+* <a href="https://github.com/mdgio/iMap/blob/master/basicviewer/src/modules/core/configuration/config.js" target="_blank">config.js</a>
+
+### Creating new tools
 
 
-Creating new tools in toolmanager.js
 
 Creating new widgets in tabmanager.js
 
