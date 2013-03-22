@@ -39,4 +39,14 @@ Browse the code for help when working with Dojo, AMD, and the ArcGIS API.  Many 
 Most of the functional styling for the application is located in main.css.  This file sets the layout parameters, general behavior, and universal styling themes on all components in the page.  It overrides other css from .claro and .esri.  Additional styling is handled by the css “themes” which generally set the color and background gradients of elements that display colors relating to the set theme in the app config or what has been selected in AGO
 There is an additional css file called ie.css that handles special CSS properties to ensure compliance with Microsoft’s Internet Explorer.  Several modules may contain their own css files that are specific to the contents of that widget’s layout and behavior and will only be downloaded if the widget is instantiated
 
+
+### Visual Aids
+
+* [Application Loading](http://staging.geodata.doit.maryland.gov/Documents/PDFs/Application Loading Workflow.pdf)
+* [Application Workflow]( http://staging.geodata.doit.maryland.gov/Documents/PDFs/MD iMap- 3- Application Workflow.pdf)
+* [Application Hosting]( http://staging.geodata.doit.maryland.gov/Documents/PDFs/MD iMap- 10- Workflow.pdf)
+
+
+
+
 ***
