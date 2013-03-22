@@ -6,8 +6,8 @@ There are several methods to force Javascript to operate as an object oriented l
 
 For configuring the application locally, see: 
 * <a href="https://github.com/mdgio/iMap/blob/master/basicviewer/src/modules/core/configuration/app.js" target="_blank">app.js</a>
-* <a href="https://github.com/mdgio/iMap/blob/master/basicviewer/webmap.js" target="_blank">webmap.js</a>
-* <a href="https://github.com/mdgio/iMap/blob/master/basicviewer/AddLayers.js" target="_blank">AddLayers.js</a>
+**  <a href="https://github.com/mdgio/iMap/blob/master/basicviewer/webmap.js" target="_blank">webmap.js</a>
+** <a href="https://github.com/mdgio/iMap/blob/master/basicviewer/AddLayers.js" target="_blank">AddLayers.js</a>
 
 For registering and configuring your application as a template on ArcGIS Online visit the <a href="http://resources.arcgis.com/en/help/main/10.1/#/About_developing_with_ArcGIS_Online/01w100000089000000/" target="_blank">ESRI Help</a>
 To match your applications config options and the available config options in ArcGIS Online use the file
