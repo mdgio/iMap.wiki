@@ -25,8 +25,19 @@ The iMap Code repository contains all necessary project files for the new iMap A
 
 ###   Tutorials
 
+* Managing Scope
+* Creating Tools
+* Creating Widgets(Tabs)
+* Styling
+
 ###   Existing Widgets/Tools
 
+* Data Interop (Add Shapefile)
+* Drawing Toolbar (Not Yet Implemented)
+* Basemap Gallery
+* Geolocation
+* Geocoder
+* Print
 
 ***
 
