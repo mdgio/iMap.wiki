@@ -26,11 +26,11 @@ Browse the code for help when working with Dojo, AMD, and the ArcGIS API.  Many 
 &nbsp;&nbsp;&nbsp;<a href="https://github.com/juliafischer/iMap-CapitalBudget/tree/master/basicviewer/src/modules/custom" target="_blank">iMapCapital Budget Custom Modules</a> <br>
 &nbsp;&nbsp;&nbsp;<a href="https://github.com/juliafischer/iMap-CapitalBudget/blob/master/basicviewer/src/modules/core/utilities/tabmanager.js" target="_blank">iMap Capital Budget tabmanager.js</a>
 
-* Include environment.js in your module to gain access to browser/device settings.  It is a singleton, so can be called directly, without creating a new instance.  https://github.com/mdgio/iMap/blob/master/basicviewer/src/modules/core/utilities/environment.js
+* Include environment.js in your module to gain access to browser/device settings.  It is a singleton, so can be called directly, without creating a new instance.  See: <a href="https://github.com/mdgio/iMap/blob/master/basicviewer/src/modules/core/utilities/environment.js" target="_blank">environment.js</a>
 
 * Dojo/has is another good module for detecting capabilities of the browser: http://dojotoolkit.org/reference-guide/1.8/dojo/has.html
 
-* The ArcGIS Map object (esri.map) can be referenced directly by any module by including the maphandler.js in your module.  It is a singleton, so can be called directly, without creating a new instance.  https://github.com/mdgio/iMap/blob/master/basicviewer/src/modules/core/utilities/maphandler.js
+* The ArcGIS Map object (esri.map) can be referenced directly by any module by including the maphandler.js in your module.  It is a singleton, so can be called directly, without creating a new instance.  See: <a href="https://github.com/mdgio/iMap/blob/master/basicviewer/src/modules/core/utilities/maphandler.js" target="_blank">maphandler.js</a>
 
 ### Styling using CSS
 
