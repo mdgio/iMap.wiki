@@ -10,14 +10,27 @@ For configuring the application locally, see:
 * <a href="https://github.com/mdgio/iMap/blob/master/basicviewer/AddLayers.js" target="_blank">AddLayers.js</a>
 
 For registering and configuring your application as a template on ArcGIS Online visit the <a href="http://resources.arcgis.com/en/help/main/10.1/#/About_developing_with_ArcGIS_Online/01w100000089000000/" target="_blank">ESRI Help</a>
-To match your applications config options and the available config options in ArcGIS Online use this file
+To match your applications config options and the available config options in ArcGIS Online use the file
 <a href="https://github.com/mdgio/iMap/blob/master/basicviewer/src/modules/core/configuration/config.js" target="_blank">config.js</a> and follow the <a href="http://resources.arcgis.com/en/help/main/10.1/#/Adding_configurable_parameters_to_templates/01w10000008n000000/" target="_blank">documentation</a>
 
-### Creating new tools
+### Creating new Modules
+Browse the code for help when working with Dojo, AMD, and the ArcGIS API.  Many issues might have already been encountered.
 
+* When creating a new module, considering starting by copy/pasting an existing similar module.
 
+* To add a new left pane tab, reference the comments in the TabManger.js module https://github.com/mdgio/iMap/blob/master/basicviewer/src/modules/core/utilities/tabmanager.js
 
-Creating new widgets in tabmanager.js
+* To add a new map tool, reference the comments in the ToolManger.js module https://github.com/mdgio/iMap/blob/master/basicviewer/src/modules/core/utilities/toolmanager.js
+
+* When creating a custom module for your application, the custom tabs for the Capital Budget fork can serve as a good reference.  
+See: <a href="https://github.com/juliafischer/iMap-CapitalBudget/tree/master/basicviewer/src/modules/custom" target="_blank"> iMapCapital Budget Custom Modules</a> <br>
+<a href="https://github.com/juliafischer/iMap-CapitalBudget/blob/master/basicviewer/src/modules/core/utilities/tabmanager.js" target="_blank">iMap Capital Budget tabmanager.js</a>
+
+* Include environment.js in your module to gain access to browser/device settings.  It is a singleton, so can be called directly, without creating a new instance.  https://github.com/mdgio/iMap/blob/master/basicviewer/src/modules/core/utilities/environment.js
+
+* Dojo/has is another good module for detecting capabilities of the browser: http://dojotoolkit.org/reference-guide/1.8/dojo/has.html
+
+* The ArcGIS Map object (esri.map) can be referenced directly by any module by including the maphandler.js in your module.  It is a singleton, so can be called directly, without creating a new instance.  https://github.com/mdgio/iMap/blob/master/basicviewer/src/modules/core/utilities/maphandler.js
 
 ### Styling using CSS
 
