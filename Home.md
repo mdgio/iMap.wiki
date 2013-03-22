@@ -18,6 +18,10 @@ The iMap Code repository contains all necessary project files for the new iMap A
 
 ###   [Getting Started](https://github.com/mdgio/iMap/wiki/Getting-Started)
 
+* Getting the code
+* Setting up IIS
+* Getting the WebStorm IDE
+* Setting up a project
 
 ###   Tutorials
 
