@@ -16,7 +16,7 @@ To match your applications config options and the available config options in Ar
 ### Creating new Modules
 Browse the code for help when working with Dojo, AMD, and the ArcGIS API.  Many issues might have already been encountered.
 
-* When creating a new module, considering starting by copy/pasting an existing similar module.
+* When creating a new module, considering starting by copying/pasting an existing similar module.
 
 * To add a new left pane tab, reference the comments in the TabManger.js module https://github.com/mdgio/iMap/blob/master/basicviewer/src/modules/core/utilities/tabmanager.js
 
