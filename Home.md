@@ -23,7 +23,7 @@ The iMap Code repository contains all necessary project files for the new iMap A
 * Getting the WebStorm IDE
 * Setting up a project
 
-###   Tutorials
+###   [Working with the Code](https://github.com/mdgio/iMap/wiki/Working-with-the-Code)
 
 * Managing Scope
 * Creating Tools
