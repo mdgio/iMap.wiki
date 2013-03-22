@@ -39,3 +39,7 @@ Follow the URL reference prompt when hovering over a break point.
 
 Here is a fully capable debugging example:
 ![Full Debug Example](http://staging.geodata.doit.maryland.gov/Documents/Images/19-WebStorm-Debug-ChromeFix.png)
+
+
+
+***
