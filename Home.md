@@ -26,8 +26,8 @@ The iMap Code repository contains all necessary project files for the new iMap A
 ###   [Working with the Code](https://github.com/mdgio/iMap/wiki/Working-with-the-Code)
 
 * Managing Scope
-* Creating Tools
-* Creating Widgets(Tabs)
+* Configuring the Application
+* Creating New Modules
 * Styling
 
 ###   Existing Widgets/Tools
