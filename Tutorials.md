@@ -23,8 +23,8 @@ Browse the code for help when working with Dojo, AMD, and the ArcGIS API.  Many 
 * To add a new map tool, reference the comments in the ToolManger.js module https://github.com/mdgio/iMap/blob/master/basicviewer/src/modules/core/utilities/toolmanager.js
 
 * When creating a custom module for your application, the custom tabs for the Capital Budget fork can serve as a good reference.  See: 
-**  <a href="https://github.com/juliafischer/iMap-CapitalBudget/tree/master/basicviewer/src/modules/custom" target="_blank"> iMapCapital Budget Custom Modules</a> 
-**  <a href="https://github.com/juliafischer/iMap-CapitalBudget/blob/master/basicviewer/src/modules/core/utilities/tabmanager.js" target="_blank">iMap Capital Budget tabmanager.js</a>
+*  <a href="https://github.com/juliafischer/iMap-CapitalBudget/tree/master/basicviewer/src/modules/custom" target="_blank"> iMapCapital Budget Custom Modules</a> 
+*  <a href="https://github.com/juliafischer/iMap-CapitalBudget/blob/master/basicviewer/src/modules/core/utilities/tabmanager.js" target="_blank">iMap Capital Budget tabmanager.js</a>
 
 * Include environment.js in your module to gain access to browser/device settings.  It is a singleton, so can be called directly, without creating a new instance.  https://github.com/mdgio/iMap/blob/master/basicviewer/src/modules/core/utilities/environment.js
 
