@@ -8,6 +8,8 @@ This the page for resources on
 *  [Visual Cheat Sheet](http://ndpsoftware.com/git-cheatsheet.html#loc=stash;)<br>
 *  [Command Shortcuts]( https://na1.salesforce.com/help/doc/en/salesforce_git_developer_cheatsheet.pdf)<br>
 *  [Pro Git Online Book](http://git-scm.com/book)
+*  Overview of iMap on GitHub:
+![diagram](https://raw.github.com/mdgio/iMap/master/GitHub-iMap.png)
 
 ###  ArcGIS Javascript API
 
