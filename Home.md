@@ -6,7 +6,7 @@ Maryland iMap provides a common platform for geospatial web development througho
 
 The iMap Code repository contains all necessary project files for the new iMap Application Template.  The viewer has been redesigned with new technologies in mind to move away from plug-in based web mapping applications.   iMap offers a consistent look and feel across the browser and device spectrum.  It is intended to aid state agencies and organizations access a standard mapping template that is easy to work with, and significantly reduce the time to stand up new instances. The template provides core functionality for viewing, consuming, and sharing geospatial data. Built using HTML5 web standards and the ESRI ArcGIS API for Javascript, the open source code base enables developer collaboration and extension. iMap also includes the capability for the ArcGIS Online user community to easily configure new web applications.
 
-
+![diagram](https://raw.github.com/mdgio/iMap/master/Goals.PNG)
 
 ###   [Resources](https://github.com/mdgio/iMap/wiki/Resources)
 
@@ -40,5 +40,4 @@ The iMap Code repository contains all necessary project files for the new iMap A
 * Print
 
 ***
-
 
