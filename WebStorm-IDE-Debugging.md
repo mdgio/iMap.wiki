@@ -18,7 +18,7 @@ Lastly, an extension must be added to Chrome.  It is available in the Google Chr
 To run the code, push the Debug button in the toolbar.
 ![Debug Example](http://staging.geodata.doit.maryland.gov/Documents/Images/11-WebStorm-Debug.png)
 
-### Troubleshooting the Debugger
+### **Troubleshooting the Debugger**
 
 1.  If WebStorm cannot find the Google Chrome executable file:
 
@@ -28,7 +28,7 @@ Open the Settings Menu.
 ![Setting Menu](http://staging.geodata.doit.maryland.gov/Documents/Images/13-WebStorm-Debug-ChromeFix.png)
 
 Set the web browser executable.
-![Web Browser Executable](http://staging.geodata.doit.maryland.gov/Documents/Images/14-WebStorm-Debug-ChromeFix.pg)
+![Web Browser Executable](http://staging.geodata.doit.maryland.gov/Documents/Images/14-WebStorm-Debug-ChromeFix.png)
 
 2.  If the debugger cannot reach your break points.
 
