@@ -12,7 +12,7 @@ Select a Remote Configuration.
 Set the URL to the virtual directory of your application that is running through IIS.  Make sure to turn on "Check that no other instances are running." 
 ![Debug](http://staging.geodata.doit.maryland.gov/Documents/Images/10-WebStorm-DebugConfig.png)
 
-Lastly, an extension must be added to Chrome.  It is available in the Google Chrome Web Store\[https://chrome.google.com/webstore/detail/jetbrains-ide-support/hmhgeddbohgjknpmjagkdomcpobmllji](here).
+Lastly, an extension must be added to Chrome.  It is available in the [Google Chrome Web Store.](https://chrome.google.com/webstore/detail/jetbrains-ide-support/hmhgeddbohgjknpmjagkdomcpobmllji). 
 ![Chrome Web Store](http://staging.geodata.doit.maryland.gov/Documents/Images/JetBrains%20IDE%20Support-Chrome%20Webstore.png)
 
 To run the code, push the Debug button in the toolbar.
