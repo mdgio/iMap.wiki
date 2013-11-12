@@ -1,7 +1,7 @@
 ### Managing scope 
 
 There are several methods to force Javascript to operate as an object oriented language, including additonal libraries like CoffeScript and TypeScript.  Dojo uses serveral libraries to manage scope.  Use dojo/_base/lang (i.e "lang.hitch(this, <fxn>)") for callbacks and event handlers to make sure they run in the scope of your module. 
-See the <a href="http://dojotoolkit.org/reference-guide/1.8/dojo/_base/lang.html#dojo-base-lang-hitch" target="_blank">Dojo Documentation</a>
+See the <a href="http://dojotoolkit.org/reference-guide/1.8/dojo/base/lang.html#dojo-base-lang-hitch" target="_blank">Dojo Documentation</a>
 
 ### Configuring the Application
 
