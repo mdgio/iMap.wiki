@@ -33,11 +33,21 @@ The iMap Code repository contains all necessary project files for the new iMap A
 ###   Existing Widgets/Tools
 
 * Data Interop (aka Add Shapefile)
-* Drawing Toolbar (Not Yet Implemented)
+* Drawing Tools
+* Measure Tools
 * Basemap Gallery
 * Geolocation
 * Geocoder
 * Print
+
+###   Change Log
+(2/28/2014)
+* Updated to ArcGIS Javascript API 3.8 and Dojo 1.9
+* Query Toolset added
+* Measure Toolset added
+* Drawing Toolset added
+* Zoom to (Maryland) County ability added
+* Home button added(ability to zoom back to initial extent of map)
 
 ***
 
