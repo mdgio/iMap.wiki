@@ -21,7 +21,7 @@ This the page for resources on
 * [[State of Maryland Account](http://maryland.maps.arcgis.com)](State of Maryland Account)
 * [ArcGIS Online Documentation](http://doc.arcgis.com/en/arcgis-online/)
 * [Developing with ArcGIS Online](http://doc.arcgis.com/en/arcgis-online/reference/develop-with-agol.htm)
-* [Portal for ArcGIS Overview](http://www.arcgis.com/apidocs/rest/overview.html)
+* [Portal for ArcGIS Overview](http://resources.arcgis.com/en/help/main/10.2/#/What_is_Portal_for_ArcGIS/019300000007000000/)
 * [Portal for ArcGIS API] (http://www.arcgis.com/apidocs/rest/)
 
 ###  Dojo
