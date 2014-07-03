@@ -13,8 +13,8 @@ This the page for resources on
 
 ###  ArcGIS Javascript API
 
-* [Documentation](http://help.arcgis.com/en/webapi/javascript/arcgis/)
-* [Overview](http://help.arcgis.com/en/webapi/javascript/arcgis/jshelp/)
+* [Documentation](https://developers.arcgis.com/javascript/jsapi/)
+* [Overview](https://developers.arcgis.com/javascript/)
 
 ###  ArcGIS Online for Organizations
 
