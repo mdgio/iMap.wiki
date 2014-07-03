@@ -37,7 +37,7 @@ This the page for resources on
 
 * [MD iMap Portal Home Page](http://imap.maryland.gov)
 * [Existing Apps](http://imap.maryland.gov/Pages/map-gallery.aspx)
-* [Services](http://data.imap.maryland.gov/)
+* [Data Catalog](http://data.imap.maryland.gov/)
 
 
 ***
