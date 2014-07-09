@@ -44,6 +44,8 @@ The iMap Code repository contains all necessary project files for the new iMap A
 7/9/2014
 * new comments in ArcGISservicestoJSON.py
 * new Addlayer.js file for Add Data tab.  All new REST services: no dead ones!
+
+7/7/2014
 * reversion of esri.css in index.html from version 3.9 to 3.8 due to issues with buttons in popup titlebar.
 
 7/3/2014
