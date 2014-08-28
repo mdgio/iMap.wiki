@@ -41,12 +41,35 @@ The iMap Code repository contains all necessary project files for the new iMap A
 * Print
 
 ###   Change Log
+8/6/2014
+* Changes to config.js to include the new themes (earth1, earth2, black) in configuration panel when configuring a web app in ArcGIS Online.
+* Added text back in to querying.html for user instruction for field entry.
+
+8/4/2014
+* Update to ArcGIS JS API 3.10  (Check out how the measure tool operates now in 3.10!)
+* Popup improvements
+	** Fixed for titlebar in themes; maximize, minimize, remove buttons
+	** With JS API 3.10, better display with selected feature
+	** removed previous pointers in template in favor of default ones via JS API 3.10 
+* Update to the AddLayers.js for Add Data tab providing more layers (map services) for user.
+* Addition of new themes:
+	** "earth1" --darker browns, like chocolates
+	** "earth2" --lighter browns, like mustards
+	** "black" --simililar to "imap" but darker
+* Query tool improvements:
+	** Better phrasing to instruct user on how to enter a value for a selected field
+	** Enforcing any user input to convert to upper case and then compare to an upper case value so to ensure non case sensitive attribute queries. 
+* More or improved in-code commentary
+* CSS improvements
+    ** Better consistent deployment of CSS theme in HTM framework
+    ** Addition of "red" color for hover event over slider bar between map and left pane to alert user of ability to move the slider between the left and map panes.
+
 7/9/2014
-* new comments in ArcGISservicestoJSON.py
-* new Addlayer.js file for Add Data tab.  All new REST services: no dead ones!
+* New comments in ArcGISservicestoJSON.py
+* New Addlayer.js file for Add Data tab.  All new REST services: no dead ones!
 
 7/7/2014
-* reversion of esri.css in index.html from version 3.9 to 3.8 due to issues with buttons in popup titlebar.
+* Reversion of esri.css in index.html from version 3.9 to 3.8 due to issues with buttons in popup titlebar.
 
 7/3/2014
 * CSS corrections to allow for color changes to Home Button and recently added tools when themes are changed.  (Themes:  imap, gray, blue, green, purple, orange)
