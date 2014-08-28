@@ -53,16 +53,16 @@ The iMap Code repository contains all necessary project files for the new iMap A
 	* removed previous pointers in template in favor of default ones via JS API 3.10 
 * Update to the AddLayers.js for Add Data tab providing more layers (map services) for user.
 * Addition of new themes:
-	** "earth1" --darker browns, like chocolates
-	** "earth2" --lighter browns, like mustards
-	** "black" --simililar to "imap" but darker
+	* "earth1" --darker browns, like chocolates
+	* "earth2" --lighter browns, like mustards
+	* "black" --simililar to "imap" but darker
 * Query tool improvements:
-	** Better phrasing to instruct user on how to enter a value for a selected field
-	** Enforcing any user input to convert to upper case and then compare to an upper case value so to ensure non case sensitive attribute queries. 
+	* Better phrasing to instruct user on how to enter a value for a selected field
+	* Enforcing any user input to convert to upper case and then compare to an upper case value so to ensure non case sensitive attribute queries. 
 * More or improved in-code commentary
 * CSS improvements
-    ** Better consistent deployment of CSS theme in HTM framework
-    ** Addition of "red" color for hover event over slider bar between map and left pane to alert user of ability to move the slider between the left and map panes.
+    * Better consistent deployment of CSS theme in HTM framework
+    * Addition of "red" color for hover event over slider bar between map and left pane to alert user of ability to move the slider between the left and map panes.
 
 7/9/2014
 * New comments in ArcGISservicestoJSON.py
