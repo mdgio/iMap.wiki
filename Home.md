@@ -48,9 +48,9 @@ The iMap Code repository contains all necessary project files for the new iMap A
 8/4/2014
 * Update to ArcGIS JS API 3.10  (Check out how the measure tool operates now in 3.10!)
 * Popup improvements
-	** Fixed for titlebar in themes; maximize, minimize, remove buttons
-	** With JS API 3.10, better display with selected feature
-	** removed previous pointers in template in favor of default ones via JS API 3.10 
+	* Fixed for titlebar in themes; maximize, minimize, remove buttons
+	* With JS API 3.10, better display with selected feature
+	* removed previous pointers in template in favor of default ones via JS API 3.10 
 * Update to the AddLayers.js for Add Data tab providing more layers (map services) for user.
 * Addition of new themes:
 	** "earth1" --darker browns, like chocolates
