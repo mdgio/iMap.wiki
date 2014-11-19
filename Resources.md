@@ -28,7 +28,7 @@ This the page for resources on
 
 * [Documentation](http://dojotoolkit.org/)
 * [API](http://dojotoolkit.org/api/)
-* [AMD](http://dojotoolkit.org/documentation/tutorials/1.8/modules/)
+* [AMD](http://dojotoolkit.org/documentation/tutorials/1.10/modules/)
 * [Commonly Used Elements](https://github.com/mdgio/iMap/wiki/Commonly-Used-Dojo-Elements)
 * [Theme Previewer](http://demos.dojotoolkit.org/demos/themePreviewer/demo.html)
 
