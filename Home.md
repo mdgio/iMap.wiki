@@ -2,7 +2,8 @@
 
 ###  Introduction
 
-
+![diagram](https://cloud.githubusercontent.com/assets/6116369/5108521/ef92365a-6fd8-11e4-9102-fd26fcb892ad.png)
+[View live](http://geodata.md.gov/imaptemplate)
 
 Maryland iMap provides a common platform for geospatial web development throughout the state.  Please visit the [MD iMap Portal](http://imap.maryland.gov/) to discover existing applications and services, and to contact the Maryland Geographic Information Office with requests and questions. 
 
