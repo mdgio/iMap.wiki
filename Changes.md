@@ -1,11 +1,11 @@
 # Changes to the MD iMAP Template
 
-## 8/6/2014
+### 8/6/2014
 
     * Changes to config.js to include the new themes (earth1, earth2, black) in configuration panel when configuring a web app in ArcGIS Online.
     * Added text back in to querying.html for user instruction for field entry.
 
-## 8/4/2014
+### 8/4/2014
 
     * Update to ArcGIS JS API 3.10 (Check out how the measure tool operates now in 3.10!)
     *  Popup improvements:
@@ -25,16 +25,16 @@
         ** Better consistent deployment of CSS theme in HTM framework
         ** Addition of "red" color for hover event over slider bar between map and left pane to alert user of ability to move the slider between the left and map panes.
 
-## 7/9/2014
+### 7/9/2014
 
     * New comments in ArcGISservicestoJSON.py
     * New Addlayer.js file for Add Data tab. All new REST services: no dead ones!
 
-## 7/7/2014
+### 7/7/2014
 
     * Reversion of esri.css in index.html from version 3.9 to 3.8 due to issues with buttons in popup titlebar.
 
-## 7/3/2014
+### 7/3/2014
 
     * CSS corrections to allow for color changes to Home Button and recently added tools when themes are changed. (Themes: imap, gray, blue, green, purple, orange)
     * Placement adjustments to Search and Zoom to County tools to allow better map viewing on smaller form factor screens.
@@ -47,11 +47,11 @@
     * Added some extra commentary in code.
     * Added missing semicolons in several locations in application.
 
-## 4/22/2014
+### 4/22/2014
 
     * Code for a needed array in _TOCNode.js that handles duplicate symbology that was added in a November 20, 2013 update was missing from latter updates. It is re-introduced here.
 
-## 2/28/2014
+### 2/28/2014
 
     * Updated to ArcGIS Javascript API 3.8 and Dojo 1.9
     * Added "Zoom to County" ability via zoom-to-feature tool.
