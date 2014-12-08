@@ -1,4 +1,3 @@
-This is the page for resources on...
 ###  GitHub<br>
 
 * [Documentation](http://git-scm.com/)
