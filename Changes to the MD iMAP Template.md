@@ -1,4 +1,3 @@
-# Changes to the MD iMAP Template
 ### 10/29/2014
 * Added means to show progress when using print tool.  "Spinning gif" added to map container--hides when print task is complete or found in error.
 * Current issue with MD iMap 2.0 print service.  Changed print service from MD Geodata to one of the default ESRI ones.
