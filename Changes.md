@@ -1,4 +1,12 @@
 # Changes to the MD iMAP Template
+### 10/29/2014
+* Added means to show progress when using print tool.  "Spinning gif" added to map container--hides when print task is complete or found in error.
+* Current issue with MD iMap 2.0 print service.  Changed print service from MD Geodata to one of the default ESRI ones.
+* Updated map and image services from MD iMap 2.0 in Add Data tab (AddLayers.js file).
+* Fixed bug in ArcGISservicestoJSON.py script in AGStoJSON that prevented proper URL rendering of AGS image services.
+* Moved Measure tool styling from other CSS files to measure.css file.
+* Corrected bugs and made improvements to measure tool "results box" styling in measure.css.
+* Added revision date in lower left gutter of template to show when template was updated.
 
 ### 8/6/2014
 
