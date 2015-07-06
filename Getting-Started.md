@@ -1,12 +1,12 @@
 ### Assumptions
 
-Getting started with the MD iMap basic viewer template is easy.  Here will be described steps to access the code and start working with it using a commercially available Javascript IDE called Webstorm.  A 30 day trial version is available for free.  The are two baseline assumptions in making these suggestions: 
+Getting started with the MD iMAP basic viewer template is easy.  Here will be described steps to access the code and start working with it using a commercially available Javascript IDE called Webstorm.  A 30 day trial version is available for free.  The are two baseline assumptions in making these suggestions: 
 *      	Using Microsoft Windows 7 operating system. <br>
 *      	Fully installed Google Chrome web browser. <br>
 
 ### Getting the Code
 
-To be able to fork and download the codebase, you will be required to [Create a GitHub Account](https://github.com/users).  At this time the code is open source and freely accessible to anyone for download. Simply downloading the code files will give you access to the full directory for standing up your own project locally.  Additional steps need to be taken to use the full features and worklfows availabe in GitHub. To keep your personal code repository "linked" with the master codebase you must be made a collaborator by contacting the git hub code steward at mdgio.doit@maryland.gov.  As a collaborator you will be given access to forking the code and receiving code updates, bug fixes, and breaking changes from the master branch, as well as allowing your extensions and custom modules to be pushed back to the main code. 
+To be able to fork and download the code base, you will be required to [Create a GitHub Account](https://github.com/users).  At this time the code is open source and freely accessible to anyone for download. Simply downloading the code files will give you access to the full directory for standing up your own project locally.  Additional steps need to be taken to use the full features and workflows available in GitHub. To keep your personal code repository "linked" with the master code base you must be made a collaborator by contacting the git hub code steward at gio.doit@maryland.gov.  As a collaborator you will be given access to forking the code and receiving code updates, bug fixes, and breaking changes from the master branch, as well as allowing your extensions and custom modules to be pushed back to the main code. 
   
 GitHub offers flexibility and tools for managing a versioned code base.  Please find more details of these features in the [Resources for Git Hub](https://github.com/mdgio/iMap/wiki/Resources) section.  Because most of GitHub's functionality relies on command line script, it is recommended that you download the [GitHub Windows Client](http://windows.github.com/) for a simple user interface for managing and syncing your code.
 
@@ -34,7 +34,7 @@ The application has now been set up in IIS and you should be able to view it in 
 
 ### JetBrains WebStorm IDE
 
-WebStorm is a robust and economical Javascript IDE.  A 30 day free trial is available.  It offers a number of different functionalities that aid in working with the iMap codebase, including IntelliSense and full debugging features for Google Chrome and Mozilla Firefox.
+WebStorm is a robust and economical Javascript IDE.  A 30 day free trial is available.  It offers a number of different functionalities that aid in working with the iMAP codebase, including IntelliSense and full debugging features for Google Chrome and Mozilla Firefox.
 
 *       [Install](http://www.jetbrains.com/webstorm/)
 * 	[Project Setup](https://github.com/mdgio/iMap/wiki/Project-Setup-in-WebStorm) <br>
