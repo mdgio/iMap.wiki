@@ -5,9 +5,9 @@
 ![diagram](https://cloud.githubusercontent.com/assets/6116369/5108521/ef92365a-6fd8-11e4-9102-fd26fcb892ad.png)
 [View live](http://geodata.md.gov/imaptemplate)
 
-Maryland iMap provides a common platform for geospatial web development throughout the state.  Please visit the [MD iMap Portal](http://imap.maryland.gov/) to discover existing applications and services, and to contact the Maryland Geographic Information Office with requests and questions. 
+Maryland iMAP is Maryland's Enterprise GIS, providing GIS services and applications for both public and private use.  Please visit the [MD iMap Portal](http://imap.maryland.gov/) to discover existing applications and services, and to contact the Maryland Geographic Information Office with requests and questions. 
 
-The iMap Code repository contains all necessary project files for the new iMap Application Template.  The viewer has been redesigned with new technologies in mind to move away from plug-in based web mapping applications.   iMap offers a consistent look and feel across the browser and device spectrum.  It is intended to aid state agencies and organizations access a standard mapping template that is easy to work with, and significantly reduce the time to stand up new instances. The template provides core functionality for viewing, consuming, and sharing geospatial data. Built using HTML5 web standards and the ESRI ArcGIS API for Javascript, the open source code base enables developer collaboration and extension. iMap also includes the capability for the ArcGIS Online user community to easily configure new web applications.
+The iMAP Code repository contains all necessary project files for the new iMap Application Template.  The viewer has been redesigned with new technologies in mind to move away from plug-in based web mapping applications.  The MD iMAP Template offers a consistent look and feel across the browser and device spectrum.  It is intended to aid state agencies and organizations access a standard mapping template that is easy to work with, and significantly reduce the time to stand up new instances. The template provides core functionality for viewing, consuming, and sharing geospatial data. Built using HTML5 web standards and the ESRI ArcGIS API for Javascript, the open source code base enables developer collaboration and extension. The MD iMAP Template also includes the capability for the ArcGIS Online user community to easily configure new web applications.
 
 ![diagram](https://raw.github.com/mdgio/iMap/master/Goals.PNG)
 
@@ -17,7 +17,7 @@ The iMap Code repository contains all necessary project files for the new iMap A
 * ArcGIS Javascript API
 * ArcGIS Online for Organizations
 * Dojo
-* MD iMap Portal
+* MD iMAP Portal
 
 ###   [Getting Started](https://github.com/mdgio/iMap/wiki/Getting-Started)
 
