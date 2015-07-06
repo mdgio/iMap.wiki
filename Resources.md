@@ -32,11 +32,11 @@
 * [Theme Previewer](http://demos.dojotoolkit.org/demos/themePreviewer/demo.html)
 
 
-###  MD iMap Portal
+###  MD iMAP Portal
 
-* [MD iMap Portal Home Page](http://imap.maryland.gov)
-* [MD iMap Template Usage/Examples](http://imap.maryland.gov/Pages/template-examples.aspx)
-* [MD iMap Gallery Overview](http://imap.maryland.gov/Pages/map-gallery.aspx)
+* [MD iMAP Portal Home Page](http://imap.maryland.gov)
+* [MD iMAP Template Usage/Examples](http://imap.maryland.gov/Pages/template-examples.aspx)
+* [MD iMAP Gallery Overview](http://imap.maryland.gov/Pages/map-gallery.aspx)
 * [Data Catalog](http://data.imap.maryland.gov/)
 
 
