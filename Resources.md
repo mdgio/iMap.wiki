@@ -37,7 +37,7 @@
 * [MD iMAP Portal Home Page](http://imap.maryland.gov)
 * [MD iMAP Template Usage/Examples](http://imap.maryland.gov/Pages/template-examples.aspx)
 * [MD iMAP Gallery Overview](http://imap.maryland.gov/Pages/map-gallery.aspx)
-* [Data Catalog](http://data.imap.maryland.gov/)
+* [GIS Data Catalog](http://data.imap.maryland.gov/)
 
 
 ***
