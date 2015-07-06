@@ -41,11 +41,10 @@ Most of the functional styling for the application is located in main.css.  This
 There is an additional css file called ie.css that handles special CSS properties to ensure compliance with Microsoft’s Internet Explorer.  Several modules may contain their own css files that are specific to the contents of that widget’s layout and behavior and will only be downloaded if the widget is instantiated
 
 
-### Visual Aids
+### Additional Documentation
 
-* <a href="http://staging.geodata.doit.maryland.gov/Documents/PDFs/Application Loading Workflow.pdf" target="_blank">Application Loading</a>
-* <a href="http://staging.geodata.doit.maryland.gov/Documents/PDFs/MD iMap- 3- Application Workflow.pdf" target="_blank">Application Workflow</a>
-* <a href="http://staging.geodata.doit.maryland.gov/Documents/PDFs/MD iMap- 10- Workflow.pdf" target="_blank" >Application Hosting</a>
+* <a href="http://imap.maryland.gov/Documents/MDiMAPTemplate_ExploringTheTemplate_v2.pdf" target="_blank">Explore the MD iMAP Template</a>
+* <http://imap.maryland.gov/Documents/MDiMAPTemplate_ConfiguringTheTemplateDevelopers_v2.pdf" target="_blank">Configuring the MD iMAP Template for Developers</a>
 
 
 
