@@ -44,7 +44,7 @@ There is an additional css file called ie.css that handles special CSS propertie
 ### Additional Documentation
 
 * <a href="http://imap.maryland.gov/Documents/MDiMAPTemplate_ExploringTheTemplate_v2.pdf" target="_blank">Explore the MD iMAP Template</a>
-* <http://imap.maryland.gov/Documents/MDiMAPTemplate_ConfiguringTheTemplateDevelopers_v2.pdf" target="_blank">Configuring the MD iMAP Template for Developers</a>
+* <a href="http://imap.maryland.gov/Documents/MDiMAPTemplate_ConfiguringTheTemplateDevelopers_v2.pdf" target="_blank">Configuring the MD iMAP Template for Developers</a>
 
 
 
